@@ -11,6 +11,8 @@ import responses
 
 from wraith import WraithAPIError, WraithClient
 
+import utils.transport
+import utils.session
 BASE = "https://wraith.test"
 
 
